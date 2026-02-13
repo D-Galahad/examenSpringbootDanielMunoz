@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-DanielmApplication<danielm>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.examenspring.danielm.DanielmApplication",
+            "projectName": "danielm",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
