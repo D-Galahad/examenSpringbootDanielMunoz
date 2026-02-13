@@ -56,3 +56,4 @@ INSERT INTO vida_laboral (id, persona_id, trabajo_id, anho_fiscal, tipo_contrato
 INSERT INTO vida_laboral (id, persona_id, trabajo_id, anho_fiscal, tipo_contrato, salario_bruto_anual) VALUES (26, 4, 1, 2024, 'Indefinido', 33000.00);
 INSERT INTO vida_laboral (id, persona_id, trabajo_id, anho_fiscal, tipo_contrato, salario_bruto_anual) VALUES (27, 4, 1, 2025, 'Indefinido', 35000.00);
 INSERT INTO vida_laboral (id, persona_id, trabajo_id, anho_fiscal, tipo_contrato, salario_bruto_anual) VALUES (28, 4, 1, 2026, 'Indefinido', 38000.00);
+

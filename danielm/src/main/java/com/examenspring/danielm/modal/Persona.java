@@ -31,13 +31,12 @@ public class Persona {
         @AttributeOverride(name = "numero", column = @Column(name = "dni_numero")),
         @AttributeOverride(name = "letra", column = @Column(name = "dni_letra"))
     })
-    
-    private String dni;
+        private DniVO dni;
 
     public Persona() {
     }
 
-    public Persona(Long id, String nombre, String apellido, String dni) {
+    public Persona(Long id, String nombre, String apellido, DniVO dni) {    
         this.id = id;
         this.nombre = nombre;
         this.apellido = apellido;
@@ -76,11 +75,11 @@ public class Persona {
                 + "]";
     }
 
-    public String getDni() {
+    public DniVO getDni() {
         return dni;
     }
 
-    public void setDni(String dni) {
+    public void setDni(DniVO dni) {
         this.dni = dni;
     }
 
